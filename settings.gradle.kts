@@ -12,5 +12,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "NetMergeVPN"
+rootProject.name = "NetMergeVpn"
 include(":app")
